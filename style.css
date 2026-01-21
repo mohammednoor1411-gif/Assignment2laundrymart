@@ -1,0 +1,55 @@
+.container{
+   border:1px solid;
+}
+body{
+    background-color:mistyrose;
+}
+
+ul{
+    list-style:none;
+    text-align: center;
+}
+
+ul > li > a{
+    text-decoration: none;
+    color:rgba(77, 12, 114, 0.733);
+}
+
+li{
+    display:inline;
+    padding:5px;
+}
+#img1{
+    border-radius: 100px;
+    width:20px;
+    height:20px;
+    position:absolute;
+    left:40px;
+    margin:1px;
+    padding:1px;
+}
+
+#img2{
+    margin:90px;
+    width:370px;
+    height:400px;
+}
+
+h1{
+
+    justify-content:center;
+    font-family:  serif;
+    align-items: center;
+}
+
+p{
+    padding:0px;
+    justify-content:center;
+}
+
+input{
+    padding:0px;
+    margin:50px;
+    position:static;
+
+}
